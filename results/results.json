@@ -1,0 +1,14 @@
+{
+  "contam_rate": 0.2,
+  "n_labeled": 50,
+  "off_w0_rho0": 0.8008,
+  "off_w0_rho1": 0.5676,
+  "off_total_rho0": 0.0371,
+  "off_total_rho1": 1.5807,
+  "off_total_rho1_pred": 1.5811,
+  "off_seen_rho05": 0.3089,
+  "aucB_ref": 0.9781,
+  "aucB_w0_rho1": 0.8797,
+  "aucB_total_rho1": 0.3943,
+  "aucA_total_rho1": 0.9998
+}
